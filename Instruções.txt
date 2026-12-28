@@ -1,21 +1,23 @@
-# Sonic Master Adventure — Guia de instalação
+SONIC MASTER ADVENTURE - GUIA DE INSTALAÇÃO
 
-Obrigado por baixar **Sonic Master Adventure**! No Windows, basta extrair o jogo e jogar.
+Obrigado por baixar Sonic Master Adventure!
 
-## PC (Windows)
+PC (WINDOWS)
 
-1. Baixe o arquivo `.zip` do jogo.
-2. Clique com o botão direito no arquivo e escolha **Extrair Tudo**. Você também pode usar o 7-Zip ou o WinRAR.
-3. Abra a pasta extraída e execute **`RPG_RT.exe`**.
+1 - Baixe o arquivo ZIP do jogo.
+2 - Clique com o botão direito no arquivo e escolha “Extrair Tudo”. Se preferir, use o 7-Zip ou o WinRAR.
+3 - Abra a pasta extraída e execute o arquivo RPG_RT.exe.
 
-## Celular (Android)
+Não é necessário instalar o jogo. Basta extrair e jogar!
 
-1. Instale o **EasyRPG Player** pela Google Play Store.
-2. Baixe o arquivo `.zip` do jogo e extraia todo o conteúdo para uma pasta no celular.
-3. Abra o EasyRPG Player e adicione a pasta extraída à biblioteca.
-4. Toque em **Sonic Master Adventure** na lista para jogar.
+CELULAR (ANDROID)
+
+1 - Instale o EasyRPG Player pela Google Play Store.
+2 - Baixe o arquivo ZIP do jogo e extraia todo o conteúdo para uma pasta no celular.
+3 - Abra o EasyRPG Player e adicione a pasta extraída à biblioteca.
+4 - Toque em Sonic Master Adventure na lista para jogar.
 
 Se o jogo ficar sem som ou apresentar lentidão no Android, verifique as configurações do EasyRPG Player.
 
-**Bom jogo!**  
-Desenvolvido por **Mael Retro RPG**.
+Bom jogo!
+Desenvolvido por Mael Retro RPG.
